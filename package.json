@@ -1,0 +1,24 @@
+{
+  "name": "nextgentools-passmark-hackathon-suite",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Professional Passmark + Playwright evidence suite for NextGenTools.live",
+  "scripts": {
+    "test": "playwright test",
+    "test:nextgen": "playwright test tests/nextgentools",
+    "test:competitors": "playwright test tests/competitors",
+    "test:mobile": "playwright test tests/regression/mobile-layout.spec.ts --project mobile-chromium",
+    "report": "node --experimental-strip-types scripts/generate-summary-report.ts",
+    "judge": "playwright test tests/nextgentools/pdf-compressor.spec.ts tests/nextgentools/merge-pdf.spec.ts tests/nextgentools/image-compressor.spec.ts tests/regression/no-login-required.spec.ts tests/competitors/smallpdf-compress-pdf.spec.ts && node --experimental-strip-types scripts/generate-summary-report.ts && node --experimental-strip-types scripts/compare-competitors.ts"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.59.0",
+    "@types/node": "^24.9.1",
+        "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "passmark": "^1.0.9"
+  }
+}

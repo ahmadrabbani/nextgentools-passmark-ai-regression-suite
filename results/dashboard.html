@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NextGenTools Comparative Dashboard</title>
+  <style>
+    body { font-family: Inter, ui-sans-serif, system-ui, sans-serif; margin: 0; padding: 32px; background: #f8fafc; color: #0f172a; }
+    h1 { margin-bottom: 8px; }
+    .summary { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 16px; margin-bottom: 24px; }
+    .card { background: #fff; border: 1px solid #e2e8f0; border-radius: 16px; padding: 20px; box-shadow: 0 18px 50px rgba(15, 23, 42, 0.05); margin-bottom: 24px; }
+    .card h2 { margin-top: 0; }
+    .card table { width: 100%; border-collapse: collapse; margin-top: 16px; }
+    th, td { padding: 12px 14px; border-bottom: 1px solid #e2e8f0; text-align: left; vertical-align: top; }
+    th { background: #f1f5f9; font-weight: 700; position: sticky; top: 0; }
+    tbody tr:hover { background: #f8fafc; }
+    .note { margin-top: 12px; color: #475569; font-size: 0.95rem; }
+    code { background: #e2e8f0; padding: 2px 4px; border-radius: 4px; }
+  </style>
+</head>
+<body>
+  <h1>NextGenTools Comparative Dashboard</h1>
+  <p class="note">This report combines baseline NextGenTools benchmark data with any available competitor audit results from <code>competitor-analysis/results</code>.</p>
+  
+    <div class="summary">
+      <div class="card"><strong>4</strong> baseline runs</div>
+      <div class="card"><strong>3</strong> competitor runs</div>
+      <div class="card"><strong>3</strong> competitor sites</div>
+      <div class="card"><strong>N/A</strong> baseline avg score</div>
+      <div class="card"><strong>71.3</strong> competitor avg score</div>
+    </div>
+  
+    <section class="card">
+      <h2>Baseline benchmark runs</h2>
+      <table>
+        <thead>
+          <tr><th>Tool</th><th>URL</th><th>Status</th><th>Duration</th><th>Score</th><th>Load</th><th>Workflow</th><th>Errors</th><th>Output</th><th>Download</th></tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td>PDF to PPTX</td>
+        <td>/tools/pdf-to-pptx</td>
+        <td>passed</td>
+        <td>78.89 s</td>
+        <td>N/A</td>
+        <td>N/A</td>
+        <td>N/A</td>
+        <td>0</td>
+        <td>false</td>
+        <td>false</td>
+      </tr>
+    
+
+      <tr>
+        <td>Merge PDF</td>
+        <td>/tools/merge-pdf</td>
+        <td>passed</td>
+        <td>70.52 s</td>
+        <td>N/A</td>
+        <td>N/A</td>
+        <td>N/A</td>
+        <td>0</td>
+        <td>false</td>
+        <td>false</td>
+      </tr>
+    
+
+      <tr>
+        <td>Split PDF</td>
+        <td>/tools/split-pdf</td>
+        <td>passed</td>
+        <td>71.04 s</td>
+        <td>N/A</td>
+        <td>N/A</td>
+        <td>N/A</td>
+        <td>0</td>
+        <td>false</td>
+        <td>false</td>
+      </tr>
+    
+
+      <tr>
+        <td>Resize Image</td>
+        <td>/tools/resize-image</td>
+        <td>passed</td>
+        <td>68.85 s</td>
+        <td>N/A</td>
+        <td>N/A</td>
+        <td>N/A</td>
+        <td>0</td>
+        <td>false</td>
+        <td>false</td>
+      </tr>
+    </tbody>
+      </table>
+    </section>
+  
+    <section class="card">
+      <h2>Competitor runs</h2>
+      <table>
+        <thead>
+          <tr><th>Website</th><th>Tool</th><th>URL</th><th>Status</th><th>Duration</th><th>Overall</th><th>Performance</th><th>SEO</th><th>UX</th><th>Accessibility</th><th>Conversion</th></tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td>nextgentools.live</td>
+        <td>compress-pdf</td>
+        <td>https://nextgentools.live/tools/pdf-compressor</td>
+        <td>passed</td>
+        <td>2.59 s</td>
+        <td>66</td>
+        <td>95</td>
+        <td>40</td>
+        <td>20</td>
+        <td>100</td>
+        <td>75</td>
+      </tr>
+    
+
+      <tr>
+        <td>smallpdf.com</td>
+        <td>compress-pdf</td>
+        <td>https://smallpdf.com/compress-pdf</td>
+        <td>passed</td>
+        <td>6.67 s</td>
+        <td>68</td>
+        <td>58</td>
+        <td>100</td>
+        <td>100</td>
+        <td>58</td>
+        <td>25</td>
+      </tr>
+    
+
+      <tr>
+        <td>ilovepdf.com</td>
+        <td>compress-pdf</td>
+        <td>https://www.ilovepdf.com/compress_pdf</td>
+        <td>passed</td>
+        <td>8.08 s</td>
+        <td>80</td>
+        <td>85</td>
+        <td>80</td>
+        <td>100</td>
+        <td>92</td>
+        <td>45</td>
+      </tr>
+    </tbody>
+      </table>
+    </section>
+  
+    <section class="card">
+      <h2>Tool score comparison</h2>
+      <table>
+        <thead>
+          <tr><th>Tool</th><th>NextGenTools</th><th>ilovepdf.com</th><th>nextgentools.live</th><th>smallpdf.com</th></tr>
+        </thead>
+        <tbody>
+        <tr>
+          <td>Merge PDF</td>
+          <td>N/A</td>
+          <td>N/A</td><td>N/A</td><td>N/A</td>
+        </tr>
+
+        <tr>
+          <td>PDF to PPTX</td>
+          <td>N/A</td>
+          <td>N/A</td><td>N/A</td><td>N/A</td>
+        </tr>
+
+        <tr>
+          <td>Resize Image</td>
+          <td>N/A</td>
+          <td>N/A</td><td>N/A</td><td>N/A</td>
+        </tr>
+
+        <tr>
+          <td>Split PDF</td>
+          <td>N/A</td>
+          <td>N/A</td><td>N/A</td><td>N/A</td>
+        </tr>
+
+        <tr>
+          <td>compress-pdf</td>
+          <td>N/A</td>
+          <td>80</td><td>66</td><td>68</td>
+        </tr></tbody>
+      </table>
+      <p class="note">Scores in parentheses are the difference from the NextGenTools baseline.</p>
+    </section>
+</body>
+</html>

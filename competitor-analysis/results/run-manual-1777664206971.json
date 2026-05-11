@@ -1,0 +1,80 @@
+{
+  "url": "https://nextgentools.live/tools/pdf-compressor",
+  "tool": "compress-pdf",
+  "status": "passed",
+  "scores": {
+    "performance": 95,
+    "seo": 40,
+    "ux": 20,
+    "accessibility": 100,
+    "conversion": 75,
+    "overall": 66
+  },
+  "metrics": {
+    "statusCode": 404,
+    "loadTimeMs": 807,
+    "hasTitle": true,
+    "hasMetaDescription": false,
+    "hasH1": true,
+    "hasUploadCTA": false,
+    "loginRequiredEarly": false,
+    "paywallDetected": false,
+    "hasCanonical": false,
+    "hasStructuredContent": false,
+    "visibleAds": 0,
+    "imagesWithoutAlt": 0,
+    "buttonsWithoutLabel": 0,
+    "unlabeledInputs": 0,
+    "consoleErrorCount": 1,
+    "pageErrorCount": 0,
+    "startedAt": "2026-05-01T19:36:49.900Z",
+    "completedAt": "2026-05-01T19:36:52.487Z",
+    "durationMs": 2587
+  },
+  "findings": [
+    {
+      "category": "error",
+      "severity": "critical",
+      "title": "Page failed to load cleanly",
+      "details": "The target URL returned HTTP 404 during the audit.",
+      "recommendation": "Verify that the page is public, stable, and not redirecting to an unavailable or blocked route."
+    },
+    {
+      "category": "seo",
+      "severity": "medium",
+      "title": "Meta description missing",
+      "details": "The page does not expose a useful meta description.",
+      "recommendation": "Add a keyword-rich meta description aligned with the tool intent and conversion promise."
+    },
+    {
+      "category": "seo",
+      "severity": "medium",
+      "title": "Canonical link missing",
+      "details": "No canonical URL was detected on the page.",
+      "recommendation": "Add a canonical tag to reduce duplicate-indexation risk across variants and campaign URLs."
+    },
+    {
+      "category": "seo",
+      "severity": "low",
+      "title": "Structured content signals are thin",
+      "details": "The page shows weak semantic or structured-data signals for search engines.",
+      "recommendation": "Add schema markup or clearer semantic structure around the tool purpose and FAQ/help content."
+    },
+    {
+      "category": "ux",
+      "severity": "high",
+      "title": "Primary upload CTA is not obvious",
+      "details": "The audit could not detect a visible upload or start CTA near the public tool interface.",
+      "recommendation": "Make the main call to action larger, visible above the fold, and explicitly tied to the tool task."
+    },
+    {
+      "category": "error",
+      "severity": "high",
+      "title": "Runtime errors or fatal UI language detected",
+      "details": "Console errors: 1. Page errors: 0. Fatal UI text detected: no.",
+      "recommendation": "Review console/runtime failures and any broken-state copy visible during the first user interaction window."
+    }
+  ],
+  "summary": "Compress PDF on this public page loads relatively quickly, but misses a useful meta description, does not surface the main CTA clearly. 6 notable findings were recorded in this run.",
+  "screenshot": "/competitor-analysis/competitor-analysis-compress-pdf-manual-1777664206971.png"
+}

@@ -1,0 +1,73 @@
+{
+  "url": "https://smallpdf.com/compress-pdf",
+  "tool": "compress-pdf",
+  "status": "passed",
+  "scores": {
+    "performance": 58,
+    "seo": 100,
+    "ux": 100,
+    "accessibility": 58,
+    "conversion": 25,
+    "overall": 68
+  },
+  "metrics": {
+    "statusCode": 200,
+    "loadTimeMs": 3805,
+    "hasTitle": true,
+    "hasMetaDescription": true,
+    "hasH1": true,
+    "hasUploadCTA": true,
+    "loginRequiredEarly": true,
+    "paywallDetected": true,
+    "hasCanonical": true,
+    "hasStructuredContent": true,
+    "visibleAds": 6,
+    "imagesWithoutAlt": 2,
+    "buttonsWithoutLabel": 3,
+    "unlabeledInputs": 1,
+    "consoleErrorCount": 0,
+    "pageErrorCount": 0,
+    "startedAt": "2026-05-01T19:36:52.855Z",
+    "completedAt": "2026-05-01T19:36:59.526Z",
+    "durationMs": 6671
+  },
+  "findings": [
+    {
+      "category": "conversion",
+      "severity": "high",
+      "title": "Login friction appears before basic evaluation",
+      "details": "The page surfaces login or account prompts very early in the public flow.",
+      "recommendation": "Delay login pressure until after the visitor understands the tool value or completes a lightweight first action."
+    },
+    {
+      "category": "conversion",
+      "severity": "medium",
+      "title": "Paywall or upgrade messaging is prominent",
+      "details": "Premium or upgrade messaging is visible during the initial public page evaluation.",
+      "recommendation": "Balance upsell prompts with clearer proof of free utility to reduce friction on first visit."
+    },
+    {
+      "category": "conversion",
+      "severity": "medium",
+      "title": "Visible distractions compete with the core CTA",
+      "details": "The audit found approximately 6 potential ad or distraction containers on the page.",
+      "recommendation": "Reduce visual clutter around the fold so the main tool CTA stays dominant."
+    },
+    {
+      "category": "accessibility",
+      "severity": "medium",
+      "title": "Basic accessibility labeling gaps detected",
+      "details": "Missing alt text: 2, unlabeled buttons: 3, unlabeled inputs: 1.",
+      "recommendation": "Add alt text, aria labels, and linked form labels to tighten baseline accessibility."
+    },
+    {
+      "category": "performance",
+      "severity": "medium",
+      "title": "Initial load time is slower than ideal",
+      "details": "The page reached load completion in about 3805ms during this audit.",
+      "recommendation": "Trim blocking scripts, reduce asset weight, and prioritize above-the-fold tool UI rendering."
+    }
+  ],
+  "summary": "Compress PDF on this public page has solid baseline SEO signals, communicates the tool purpose clearly, but introduces account friction early, shows noticeable visual distractions, loads slower than ideal. 5 notable findings were recorded in this run.",
+  "screenshot": "/competitor-analysis/competitor-analysis-compress-pdf-manual-1777664212746.png"
+}

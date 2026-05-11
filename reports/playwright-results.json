@@ -1,0 +1,600 @@
+{
+  "config": {
+    "configFile": "/Users/ditit/Documents/nextgentools/passmark-tests/playwright.config.ts",
+    "rootDir": "/Users/ditit/Documents/nextgentools/passmark-tests/tests",
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 6
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "/Users/ditit/Documents/nextgentools/passmark-tests/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 6
+        },
+        "id": "chromium",
+        "name": "chromium",
+        "testDir": "/Users/ditit/Documents/nextgentools/passmark-tests/tests",
+        "testIgnore": [
+          "**/all-tools.spec.ts",
+          "**/nextgentools.spec.ts",
+          "**/seo-audit.spec.ts"
+        ],
+        "testMatch": [
+          "**/*.spec.ts"
+        ],
+        "timeout": 90000
+      },
+      {
+        "outputDir": "/Users/ditit/Documents/nextgentools/passmark-tests/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 6
+        },
+        "id": "mobile-chromium",
+        "name": "mobile-chromium",
+        "testDir": "/Users/ditit/Documents/nextgentools/passmark-tests/tests",
+        "testIgnore": [
+          "**/all-tools.spec.ts",
+          "**/nextgentools.spec.ts",
+          "**/seo-audit.spec.ts"
+        ],
+        "testMatch": [
+          "**/*.spec.ts"
+        ],
+        "timeout": 90000
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "json",
+        {
+          "outputFile": "/Users/ditit/Documents/nextgentools/passmark-tests/reports/playwright-results.json"
+        }
+      ],
+      [
+        "html",
+        {
+          "outputFolder": "/Users/ditit/Documents/nextgentools/passmark-tests/playwright-report",
+          "open": "never"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "patch",
+    "version": "1.59.1",
+    "workers": 6,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "competitors/smallpdf-compress-pdf.spec.ts",
+      "file": "competitors/smallpdf-compress-pdf.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "Competitor friction check: SmallPDF compress",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 90000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 735,
+                  "errors": [],
+                  "stdout": [
+                    {
+                      "text": "[passmark-skipped] Competitor friction test for https://smallpdf.com/compress-pdf (3 plain-English steps captured)\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-05-11T06:37:09.822Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/Users/ditit/Documents/nextgentools/passmark-tests/test-results/competitors-smallpdf-compr-a3ead-ion-check-SmallPDF-compress-chromium/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "e6392ef6eb331a57f950-a5318c2a91a586ec0643",
+          "file": "competitors/smallpdf-compress-pdf.spec.ts",
+          "line": 5,
+          "column": 1
+        },
+        {
+          "title": "Competitor friction check: SmallPDF compress",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 90000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "mobile-chromium",
+              "projectName": "mobile-chromium",
+              "results": [
+                {
+                  "workerIndex": 5,
+                  "parallelIndex": 5,
+                  "status": "passed",
+                  "duration": 765,
+                  "errors": [],
+                  "stdout": [
+                    {
+                      "text": "[passmark-skipped] Competitor friction test for https://smallpdf.com/compress-pdf (3 plain-English steps captured)\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-05-11T06:37:09.823Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/Users/ditit/Documents/nextgentools/passmark-tests/test-results/competitors-smallpdf-compr-a3ead-ion-check-SmallPDF-compress-mobile-chromium/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "e6392ef6eb331a57f950-4c90680e643160b2bf63",
+          "file": "competitors/smallpdf-compress-pdf.spec.ts",
+          "line": 5,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "nextgentools/image-compressor.spec.ts",
+      "file": "nextgentools/image-compressor.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "NextGenTools compress image flow",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 90000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 3728,
+                  "errors": [],
+                  "stdout": [
+                    {
+                      "text": "[passmark-skipped] Smoke test for /tools/compress-images (4 plain-English steps captured)\n"
+                    },
+                    {
+                      "text": "[passmark-skipped] Upload flow for /tools/compress-images (4 plain-English steps captured)\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-05-11T06:37:09.820Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/Users/ditit/Documents/nextgentools/passmark-tests/test-results/nextgentools-image-compres-4e40d-enTools-compress-image-flow-chromium/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "6adbfc78fcbbbef04d23-3db17e986f01cb6741b8",
+          "file": "nextgentools/image-compressor.spec.ts",
+          "line": 4,
+          "column": 1
+        },
+        {
+          "title": "NextGenTools compress image flow",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 90000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "mobile-chromium",
+              "projectName": "mobile-chromium",
+              "results": [
+                {
+                  "workerIndex": 6,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3084,
+                  "errors": [],
+                  "stdout": [
+                    {
+                      "text": "[passmark-skipped] Smoke test for /tools/compress-images (4 plain-English steps captured)\n"
+                    },
+                    {
+                      "text": "[passmark-skipped] Upload flow for /tools/compress-images (4 plain-English steps captured)\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-05-11T06:37:11.466Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/Users/ditit/Documents/nextgentools/passmark-tests/test-results/nextgentools-image-compres-4e40d-enTools-compress-image-flow-mobile-chromium/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "6adbfc78fcbbbef04d23-a56ddd382233d2d3cb47",
+          "file": "nextgentools/image-compressor.spec.ts",
+          "line": 4,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "nextgentools/merge-pdf.spec.ts",
+      "file": "nextgentools/merge-pdf.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "NextGenTools merge PDF flow",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 90000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 2,
+                  "status": "passed",
+                  "duration": 2706,
+                  "errors": [],
+                  "stdout": [
+                    {
+                      "text": "[passmark-skipped] Smoke test for /tools/merge-pdf (4 plain-English steps captured)\n"
+                    },
+                    {
+                      "text": "[passmark-skipped] User flow (3 plain-English steps captured)\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-05-11T06:37:09.819Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/Users/ditit/Documents/nextgentools/passmark-tests/test-results/nextgentools-merge-pdf-NextGenTools-merge-PDF-flow-chromium/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "4b5469aea0e0645658a3-5344bf0857b71f04f794",
+          "file": "nextgentools/merge-pdf.spec.ts",
+          "line": 5,
+          "column": 1
+        },
+        {
+          "title": "NextGenTools merge PDF flow",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 90000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "mobile-chromium",
+              "projectName": "mobile-chromium",
+              "results": [
+                {
+                  "workerIndex": 5,
+                  "parallelIndex": 5,
+                  "status": "passed",
+                  "duration": 7614,
+                  "errors": [],
+                  "stdout": [
+                    {
+                      "text": "[passmark-skipped] Smoke test for /tools/merge-pdf (4 plain-English steps captured)\n"
+                    },
+                    {
+                      "text": "[passmark-skipped] User flow (3 plain-English steps captured)\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-05-11T06:37:10.911Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/Users/ditit/Documents/nextgentools/passmark-tests/test-results/nextgentools-merge-pdf-NextGenTools-merge-PDF-flow-mobile-chromium/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "4b5469aea0e0645658a3-33eab8e3c2673982c3e3",
+          "file": "nextgentools/merge-pdf.spec.ts",
+          "line": 5,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "nextgentools/pdf-compressor.spec.ts",
+      "file": "nextgentools/pdf-compressor.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "NextGenTools PDF compressor user flow",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 90000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 3,
+                  "status": "passed",
+                  "duration": 2657,
+                  "errors": [],
+                  "stdout": [
+                    {
+                      "text": "[passmark-skipped] Smoke test for /tools/compress-pdf (4 plain-English steps captured)\n"
+                    },
+                    {
+                      "text": "[passmark-skipped] Upload flow for /tools/compress-pdf (4 plain-English steps captured)\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-05-11T06:37:09.827Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/Users/ditit/Documents/nextgentools/passmark-tests/test-results/nextgentools-pdf-compresso-e72ac-ls-PDF-compressor-user-flow-chromium/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "ed671110965fcf173500-3ca0547bb4ebcc8d059e",
+          "file": "nextgentools/pdf-compressor.spec.ts",
+          "line": 4,
+          "column": 1
+        },
+        {
+          "title": "NextGenTools PDF compressor user flow",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 90000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "mobile-chromium",
+              "projectName": "mobile-chromium",
+              "results": [
+                {
+                  "workerIndex": 7,
+                  "parallelIndex": 3,
+                  "status": "passed",
+                  "duration": 2362,
+                  "errors": [],
+                  "stdout": [
+                    {
+                      "text": "[passmark-skipped] Smoke test for /tools/compress-pdf (4 plain-English steps captured)\n"
+                    },
+                    {
+                      "text": "[passmark-skipped] Upload flow for /tools/compress-pdf (4 plain-English steps captured)\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-05-11T06:37:13.457Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/Users/ditit/Documents/nextgentools/passmark-tests/test-results/nextgentools-pdf-compresso-e72ac-ls-PDF-compressor-user-flow-mobile-chromium/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "ed671110965fcf173500-df18239bf68586d45626",
+          "file": "nextgentools/pdf-compressor.spec.ts",
+          "line": 4,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "regression/no-login-required.spec.ts",
+      "file": "regression/no-login-required.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "No-login-required promise holds on core routes",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 90000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 4,
+                  "status": "passed",
+                  "duration": 4003,
+                  "errors": [],
+                  "stdout": [
+                    {
+                      "text": "[passmark-skipped] No-login-required flow (3 plain-English steps captured)\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-05-11T06:37:09.820Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/Users/ditit/Documents/nextgentools/passmark-tests/test-results/regression-no-login-requir-d9c0c-romise-holds-on-core-routes-chromium/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "e020d7990dd5e4af3075-c8d8f468e504b691e214",
+          "file": "regression/no-login-required.spec.ts",
+          "line": 15,
+          "column": 1
+        },
+        {
+          "title": "No-login-required promise holds on core routes",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 90000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "mobile-chromium",
+              "projectName": "mobile-chromium",
+              "results": [
+                {
+                  "workerIndex": 8,
+                  "parallelIndex": 2,
+                  "status": "passed",
+                  "duration": 25278,
+                  "errors": [],
+                  "stdout": [
+                    {
+                      "text": "[passmark-skipped] No-login-required flow (3 plain-English steps captured)\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-05-11T06:37:13.470Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/Users/ditit/Documents/nextgentools/passmark-tests/test-results/regression-no-login-requir-d9c0c-romise-holds-on-core-routes-mobile-chromium/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "e020d7990dd5e4af3075-76b5e91cd542506cb49f",
+          "file": "regression/no-login-required.spec.ts",
+          "line": 15,
+          "column": 1
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-05-11T06:37:08.915Z",
+    "duration": 29977.648,
+    "expected": 10,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  }
+}

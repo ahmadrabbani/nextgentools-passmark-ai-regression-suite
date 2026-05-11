@@ -1,0 +1,86 @@
+[
+  {
+    "title": "Competitor benchmark: SmallPDF upload friction",
+    "severity": "Low",
+    "route": "https://smallpdf.com/compress-pdf",
+    "steps": [
+      "Open page",
+      "Try to reach upload",
+      "Observe blockers/popups"
+    ],
+    "expected": "User reaches upload in minimal steps with no gating.",
+    "actual": "no major friction observed on first flow",
+    "suggestedFix": "N/A for competitor; keep as market benchmark context.",
+    "status": "pending"
+  },
+  {
+    "title": "Competitor benchmark: SmallPDF upload friction",
+    "severity": "Low",
+    "route": "https://smallpdf.com/compress-pdf",
+    "steps": [
+      "Open page",
+      "Try to reach upload",
+      "Observe blockers/popups"
+    ],
+    "expected": "User reaches upload in minimal steps with no gating.",
+    "actual": "login/signup prompt visible",
+    "suggestedFix": "N/A for competitor; keep as market benchmark context.",
+    "status": "pending"
+  },
+  {
+    "title": "Competitor benchmark: SmallPDF upload friction",
+    "severity": "Low",
+    "route": "https://smallpdf.com/compress-pdf",
+    "steps": [
+      "Open page",
+      "Try to reach upload",
+      "Observe blockers/popups"
+    ],
+    "expected": "User reaches upload in minimal steps with no gating.",
+    "actual": "no major friction observed on first flow",
+    "suggestedFix": "N/A for competitor; keep as market benchmark context.",
+    "status": "pending"
+  },
+  {
+    "title": "Competitor benchmark: SmallPDF upload friction",
+    "severity": "Low",
+    "route": "https://smallpdf.com/compress-pdf",
+    "steps": [
+      "Open page",
+      "Try to reach upload",
+      "Observe blockers/popups"
+    ],
+    "expected": "User reaches upload in minimal steps with no gating.",
+    "actual": "no major friction observed on first flow",
+    "suggestedFix": "N/A for competitor; keep as market benchmark context.",
+    "status": "pending"
+  },
+  {
+    "title": "Competitor benchmark: SmallPDF upload friction",
+    "severity": "Low",
+    "route": "https://smallpdf.com/compress-pdf",
+    "steps": [
+      "Open page",
+      "Try to reach upload",
+      "Observe blockers/popups"
+    ],
+    "expected": "User reaches upload in minimal steps with no gating.",
+    "actual": "login/signup prompt visible",
+    "suggestedFix": "N/A for competitor; keep as market benchmark context.",
+    "status": "pending"
+  },
+  {
+    "title": "Competitor benchmark: SmallPDF upload friction",
+    "severity": "Low",
+    "route": "https://smallpdf.com/compress-pdf",
+    "steps": [
+      "Open page",
+      "Try to reach upload",
+      "Observe blockers/popups"
+    ],
+    "expected": "User reaches upload in minimal steps with no gating.",
+    "actual": "no major friction observed on first flow",
+    "suggestedFix": "N/A for competitor; keep as market benchmark context.",
+    "status": "pending"
+  }
+]

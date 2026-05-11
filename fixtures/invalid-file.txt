@@ -1,0 +1,6 @@
+NextGenTools Passmark sample text
+
+This file exists so the test workspace ships with a plain text asset as requested.
+It can also be reused later for text-oriented or upload-adjacent benchmark cases.
+
+The current benchmark suite focuses on high-engagement PDF, image, and calculator tools.

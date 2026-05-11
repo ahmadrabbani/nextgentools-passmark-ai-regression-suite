@@ -1,0 +1,8 @@
+# Judge Mode Summary
+
+- Total tests: 10
+- Passed: 10
+- Failed: 0
+- Blocked/Flaky: 0
+- Average runtime: 5293ms
+- Assertions counted: 50

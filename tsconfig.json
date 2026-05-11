@@ -1,0 +1,23 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "strict": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "types": [
+      "node",
+      "@playwright/test"
+    ],
+    "allowImportingTsExtensions": true
+  },
+  "include": [
+    "playwright.config.ts",
+    "tests/nextgentools/**/*.ts",
+    "tests/competitors/**/*.ts",
+    "tests/regression/**/*.ts",
+    "tests/helpers/**/*.ts",
+    "scripts/**/*.ts"
+  ]
+}

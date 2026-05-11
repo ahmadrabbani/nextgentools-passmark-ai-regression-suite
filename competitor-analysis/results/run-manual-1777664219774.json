@@ -1,0 +1,66 @@
+{
+  "url": "https://www.ilovepdf.com/compress_pdf",
+  "tool": "compress-pdf",
+  "status": "passed",
+  "scores": {
+    "performance": 85,
+    "seo": 80,
+    "ux": 100,
+    "accessibility": 92,
+    "conversion": 45,
+    "overall": 80
+  },
+  "metrics": {
+    "statusCode": 200,
+    "loadTimeMs": 2336,
+    "hasTitle": true,
+    "hasMetaDescription": true,
+    "hasH1": true,
+    "hasUploadCTA": true,
+    "loginRequiredEarly": true,
+    "paywallDetected": false,
+    "hasCanonical": true,
+    "hasStructuredContent": false,
+    "visibleAds": 8,
+    "imagesWithoutAlt": 0,
+    "buttonsWithoutLabel": 0,
+    "unlabeledInputs": 1,
+    "consoleErrorCount": 0,
+    "pageErrorCount": 0,
+    "startedAt": "2026-05-01T19:36:59.888Z",
+    "completedAt": "2026-05-01T19:37:07.968Z",
+    "durationMs": 8080
+  },
+  "findings": [
+    {
+      "category": "seo",
+      "severity": "low",
+      "title": "Structured content signals are thin",
+      "details": "The page shows weak semantic or structured-data signals for search engines.",
+      "recommendation": "Add schema markup or clearer semantic structure around the tool purpose and FAQ/help content."
+    },
+    {
+      "category": "conversion",
+      "severity": "high",
+      "title": "Login friction appears before basic evaluation",
+      "details": "The page surfaces login or account prompts very early in the public flow.",
+      "recommendation": "Delay login pressure until after the visitor understands the tool value or completes a lightweight first action."
+    },
+    {
+      "category": "conversion",
+      "severity": "medium",
+      "title": "Visible distractions compete with the core CTA",
+      "details": "The audit found approximately 8 potential ad or distraction containers on the page.",
+      "recommendation": "Reduce visual clutter around the fold so the main tool CTA stays dominant."
+    },
+    {
+      "category": "accessibility",
+      "severity": "medium",
+      "title": "Basic accessibility labeling gaps detected",
+      "details": "Missing alt text: 0, unlabeled buttons: 0, unlabeled inputs: 1.",
+      "recommendation": "Add alt text, aria labels, and linked form labels to tighten baseline accessibility."
+    }
+  ],
+  "summary": "Compress PDF on this public page loads relatively quickly, has solid baseline SEO signals, communicates the tool purpose clearly, but introduces account friction early, shows noticeable visual distractions. 4 notable findings were recorded in this run.",
+  "screenshot": "/competitor-analysis/competitor-analysis-compress-pdf-manual-1777664219774.png"
+}
