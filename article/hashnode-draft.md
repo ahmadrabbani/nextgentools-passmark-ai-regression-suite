@@ -2,7 +2,7 @@
 
 Indie builders do not lose to bigger companies because of ideas. They lose because quality drifts silently while shipping fast.
 
-I built NextGenTools.live as a free browser-based utilities platform for PDF, image, text, and developer workflows. The challenge was not launching tools. The challenge was proving they stay reliable when real users click through them under normal conditions.
+I built [NextGenTools.live](https://nextgentools.live) as a free browser-based utilities platform for PDF, image, text, and developer workflows. The challenge was not launching tools. The challenge was proving they stay reliable when real users click through them under normal conditions.
 
 That is why I used Passmark + Playwright for the Breaking Apps Hackathon.
 
@@ -18,7 +18,7 @@ I created a TypeScript test suite that combines:
 - Auto-generated markdown reports for benchmark summary, bugs, and judge narrative
 
 ## 2. Why I chose NextGenTools
-NextGenTools is exactly the kind of product where quality automation matters: many utility pages, many input types, and users expecting immediate results without account friction.
+[NextGenTools.live](https://nextgentools.live) is exactly the kind of product where quality automation matters: many utility pages, many input types, and users expecting immediate results without account friction.
 
 ## 3. My test strategy
 I focused on user-visible trust signals:
@@ -82,3 +82,7 @@ I only claim numbers generated from run artifacts.
 Passmark helped me convert QA from manual spot checks into narrative-backed evidence. For indie products, that means faster iteration with fewer blind spots.
 
 If you are shipping utility tools, AI-native testing can be your unfair advantage.
+
+Product links:
+- [https://nextgentools.live](https://nextgentools.live)
+- [https://nextgentools.live/tools](https://nextgentools.live/tools)

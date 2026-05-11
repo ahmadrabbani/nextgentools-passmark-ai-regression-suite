@@ -1,6 +1,6 @@
 # NextGenTools Passmark Judge Suite
 
-Passmark + Playwright benchmark and regression suite proving NextGenTools.live reliability, speed-readiness, and user-flow clarity.
+Passmark + Playwright benchmark and regression suite proving [NextGenTools.live](https://nextgentools.live) reliability, speed-readiness, and user-flow clarity.
 
 ## Hackathon Context
 Built for the Breaking Apps Hackathon (Bug0/Passmark) with focus on:
@@ -10,7 +10,7 @@ Built for the Breaking Apps Hackathon (Bug0/Passmark) with focus on:
 - social reach
 
 ## Why this exists
-NextGenTools is a free browser tools platform. This suite validates that core utilities stay accessible, understandable, and usable without forced login flows.
+[NextGenTools.live](https://nextgentools.live) is a free browser tools platform. This suite validates that core utilities stay accessible, understandable, and usable without forced login flows.
 
 ## Passmark role
 Passmark powers plain-English user journey steps (`runSteps`) so tests reflect intent, not just brittle selectors.
@@ -46,6 +46,10 @@ Competitor tests never bypass consent walls, bot checks, or paid restrictions. A
 
 ## Results summary
 Populate this section after running `npm run judge`.
+
+## Product backlink
+- Main site: [https://nextgentools.live](https://nextgentools.live)
+- Tools index: [https://nextgentools.live/tools](https://nextgentools.live/tools)
 
 ## Article
 Hashnode draft placeholder: `article/hashnode-draft.md`
